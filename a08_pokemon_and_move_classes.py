@@ -4,7 +4,7 @@
 import random
 
 # =============================================================================
-# KIMBALL — Move Class
+# KIMBALL — Move Class (stub — Kimball will implement on his branch)
 # =============================================================================
 
 # class Move:
@@ -24,21 +24,22 @@ import random
 # ADRIEL — Pokemon Class
 # =============================================================================
 
-# class Pokemon:
-#     def __init__(self, name, elemental_type, hit_points):
-#         pass
-#
-#     def get_info(self):
-#         # Returns: "<name> - Type: <elemental_type> - Hit Points: <hit_points>"
-#         pass
-#
-#     def heal(self):
-#         # Adds 15 to hit_points, prints: "<name> has been healed to <hit_points> hit points."
-#         pass
+class Pokemon:
+    def __init__(self, name, elemental_type, hit_points):
+        self.name = name
+        self.elemental_type = elemental_type
+        self.hit_points = hit_points
+
+    def get_info(self):
+        return f"{self.name} - Type: {self.elemental_type} - Hit Points: {self.hit_points}"
+
+    def heal(self):
+        self.hit_points += 15
+        print(f"{self.name} has been healed to {self.hit_points} hit points.")
 
 
 # =============================================================================
-# JANE — Main Logic
+# JANE — Main Logic (stub — Jane will implement on her branch)
 # =============================================================================
 
 # --- Part 1: Create 9 Move objects ---
