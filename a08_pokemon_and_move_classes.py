@@ -4,7 +4,7 @@
 import random
 
 # =============================================================================
-# KIMBALL — Move Class
+# KIMBALL — Move Class (stub — Kimball will implement on his branch)
 # =============================================================================
 
 # class Move:
@@ -21,7 +21,7 @@ import random
 
 
 # =============================================================================
-# ADRIEL — Pokemon Class
+# ADRIEL — Pokemon Class (stub — Adriel will implement on her branch)
 # =============================================================================
 
 # class Pokemon:
@@ -42,37 +42,37 @@ import random
 # =============================================================================
 
 # --- Part 1: Create 9 Move objects ---
-# tackle       = Move("Tackle",        "Normal", 5,  20)
-# quick_attack = Move("Quick Attack",  "Normal", 6,  25)
-# slash        = Move("Slash",         "Normal", 10, 30)
-# flamethrower = Move("Flamethrower",  "Fire",   5,  30)
-# ember        = Move("Ember",         "Fire",   10, 20)
-# water_gun    = Move("Water Gun",     "Water",  5,  15)
-# hydro_pump   = Move("Hydro Pump",    "Water",  20, 25)
-# vine_whip    = Move("Vine Whip",     "Grass",  10, 25)
-# solar_beam   = Move("Solar Beam",    "Grass",  18, 27)
+tackle       = Move("Tackle",        "Normal", 5,  20)
+quick_attack = Move("Quick Attack",  "Normal", 6,  25)
+slash        = Move("Slash",         "Normal", 10, 30)
+flamethrower = Move("Flamethrower",  "Fire",   5,  30)
+ember        = Move("Ember",         "Fire",   10, 20)
+water_gun    = Move("Water Gun",     "Water",  5,  15)
+hydro_pump   = Move("Hydro Pump",    "Water",  20, 25)
+vine_whip    = Move("Vine Whip",     "Grass",  10, 25)
+solar_beam   = Move("Solar Beam",    "Grass",  18, 27)
 
-# move_list = [tackle, quick_attack, slash, flamethrower, ember,
-#              water_gun, hydro_pump, vine_whip, solar_beam]
+move_list = [tackle, quick_attack, slash, flamethrower, ember,
+             water_gun, hydro_pump, vine_whip, solar_beam]
 
-# --- Loop: randomly select 3 moves, print info + attack value, delete from list ---
-# for _ in range(3):
-#     chosen = random.choice(move_list)
-#     print(chosen.get_info())
-#     print("Generated attack value:", chosen.generate_attack_value())
-#     move_list.remove(chosen)
+# Loop: randomly select 3 moves, print info + attack value, remove from list
+for _ in range(3):
+    chosen = random.choice(move_list)
+    print(chosen.get_info())
+    print("Generated attack value:", chosen.generate_attack_value())
+    move_list.remove(chosen)
 
-# input("Press enter to continue...")
+input("Press enter to continue...")
 
 # --- Part 2: Create 3 Pokemon objects ---
-# bulbasaur  = Pokemon("Bulbasaur",  "Grass", 60)
-# charmander = Pokemon("Charmander", "Fire",  55)
-# squirtle   = Pokemon("Squirtle",   "Water", 65)
+bulbasaur  = Pokemon("Bulbasaur",  "Grass", 60)
+charmander = Pokemon("Charmander", "Fire",  55)
+squirtle   = Pokemon("Squirtle",   "Water", 65)
 
-# print(charmander.get_info())
-# charmander.heal()
-# print(charmander.get_info())
+print(charmander.get_info())
+charmander.heal()
+print(charmander.get_info())
 
-# pokemon_list = [bulbasaur, charmander, squirtle]
-# for pokemon in pokemon_list:
-#     print(pokemon.get_info())
+pokemon_list = [bulbasaur, charmander, squirtle]
+for pokemon in pokemon_list:
+    print(pokemon.get_info())
